@@ -1,0 +1,229 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+
+%----------FONT OPTIONS----------
+% sans-serif
+% \usepackage[sfdefault]{FiraSans}
+% \usepackage[sfdefault]{roboto}
+% \usepackage[sfdefault]{noto-sans}
+% \usepackage[default]{sourcesanspro}
+
+\usepackage[T1]{fontenc}
+\usepackage{bookman}
+
+% serif
+% \usepackage{CormorantGaramond}
+% \usepackage{charter}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%  Content Last Updated 11/2025  %%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+% \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+%   \textbf{\href{http://sourabhbajaj.com/}{\Large Sourabh Bajaj}} & Email : \href{mailto:sourabh@sourabhbajaj.com}{sourabh@sourabhbajaj.com}\\
+%   \href{http://sourabhbajaj.com/}{http://www.sourabhbajaj.com} & Mobile : +1-123-456-7890 \\
+% \end{tabular*}
+
+\begin{center}
+    {\Huge \scshape Mitchell Jacobs} \\ \vspace{1pt}
+    \small 845-721-5637 $|$ \href{mailto:resume@mrjmail.com}{\underline{mitchell@mrjmail.com}} 
+    % $|$ 
+    % \href{https://linkedin.com/in/...}{\underline{linkedin.com/in/jake}} $|$
+    % \href{https://github.com/...}{\underline{github.com/jake}}
+\end{center}
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {Communications Engineer}{Aug. 2023 -- Present}
+      {MITRE Corporation}{Bedford, MA}
+      \resumeItemListStart
+        \resumeItem{Worked across a wide variety of programs, from requirements development through flight testing prior to fielding}
+        \resumeItem{Configured a variety of physical and virtual network appliances to facilitate network testing in an air gapped environment; Cisco IOS XE, Junos OS, Juniper SSR, HAIPE, etc.}
+        \resumeItem{Integrated containerized software onto a variety of hardware and software platforms; Ruggedized Compute, 3U VPX SBCs, Podman, Kubernetes (K3S), Virtualized Hosts}
+        \resumeItem{Managed and executed lab based risk reduction integration events, coordinating disparate vendor teams in both collaborative and competitive settings.}
+        \resumeItem{Facilitated the transition from lab integration to flight based integration events, ensuring smooth testing when using costly test assets.}
+        \resumeItem{Developed a network test suite for rapid characterization of satellite based network backbones by operators with limited network debug experience.}
+        \resumeItem{Led a major architectural redesign of a prototype test bed, transitioning to a MOSA aligned containerized architecture for enhanced capability and granular control of both physical and emulated radio terminal}
+        \resumeItem{Developed custom hardware and software solutions to connect physical lab assets into existing communication system test beds}
+      \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+    \resumeSubheading
+      {Research Intern}{June 2022 -- Aug. 2022}
+      {MIT Lincoln Laboratories}{Lexington, MA}
+      \resumeItemListStart
+        \resumeItem{Completed directed independent research relating to direction finding and 5G}
+        \resumeItem{Collaboratively generated new research questions with other interns}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Wireless Communications Intern}{May 2021 -- Dec. 2021}
+      {SHURE}{Niles, IL}
+      \resumeItemListStart
+        \resumeItem{Worked on the FPGA team across multiple projects, using VHDL alongside higher level programming languages}
+        \resumeItem{Continued development of a telemetry system to debug development hardware in real time}
+        \resumeItem{Began development on FPGA based serial bridge between hardware and telemetry system}
+    \resumeItemListEnd
+
+    \resumeSubheading
+      {Teaching/Research Assistant}{March 2021 -- May 2023}
+      {WPI WiLab}{Worcester, MA}
+      \resumeItemListStart
+        \resumeItem{Conducted research centered around spectrum sharing solutions for both commercial cellular (5G) and radar systems.}
+        \resumeItem{TA for Communications Systems Courses while completing thesis}
+
+        \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+% %-----------PROJECTS-----------
+% \section{Projects}
+%     \resumeSubHeadingListStart
+%       \resumeProjectHeading
+%           {\textbf{Gitlytics} $|$ \emph{Python, Flask, React, PostgreSQL, Docker}}{June 2020 -- Present}
+%           \resumeItemListStart
+%             \resumeItem{Developed a full-stack web application using with Flask serving a REST API with React as the frontend}
+%             \resumeItem{Implemented GitHub OAuth to get data from user’s repositories}
+%             \resumeItem{Visualized GitHub data to show collaboration}
+%             \resumeItem{Used Celery and Redis for asynchronous tasks}
+%           \resumeItemListEnd
+%       \resumeProjectHeading
+%           {\textbf{Simple Paintball} $|$ \emph{Spigot API, Java, Maven, TravisCI, Git}}{May 2018 -- May 2020}
+%           \resumeItemListStart
+%             \resumeItem{Developed a Minecraft server plugin to entertain kids during free time for a previous job}
+%             \resumeItem{Published plugin to websites gaining 2K+ downloads and an average 4.5/5-star review}
+%             \resumeItem{Implemented continuous delivery using TravisCI to build the plugin upon new a release}
+%             \resumeItem{Collaborated with Minecraft server administrators to suggest features and get feedback about the plugin}
+%           \resumeItemListEnd
+%     \resumeSubHeadingListEnd
+
+
+
+%
+%-----------PROGRAMMING SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Networking \& Comms}{: Tactical Radios, SATCOM Terminals, Junos, Cisco IOS XE, HAIPE, Juniper SSR, Software Defined Radios, Various RF Test Equipment} \\
+     \textbf{Programming \& OS}{: Python, C, C++, Verilog, VHDL, MATLAB, Java, Linux, Windows Server} \\
+     \textbf{Cloud \& Virtualization}{: Proxmox, Podman, Kubernetes (K3S, RKE2), Zarf, Talos, RHEL Hypervisor, VMware ESXI, Docker} \\
+     \textbf{Other}{: Project Management, System Engineering, Requirements Development, Prototyping, Troubleshooting, PCB Design, Xilinx SoC, Arduino/Teensy}
+    }}
+ \end{itemize}
+%-------------------------------------------
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Worcester Polytechnic Institute}{Worcester, MA}
+      {Masters of Science in Electrical and Computer Engineering, Communications Systems}{Dec. 2021 -- May 2023}
+    \resumeSubheading
+      {Worcester Polytechnic Institute}{Worcester, MA}
+      {Bachelors of Science in Electrical and Computer Engineering}{Aug. 2018 -- Dec. 2021}
+  \resumeSubHeadingListEnd
+
+
+\end{document}
